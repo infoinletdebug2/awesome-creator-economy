@@ -77,6 +77,7 @@ Tools that connect brands with creators for user-generated content campaigns.
 - [Trend](https://trend.io) - UGC marketplace for content creators.
 - [Insense](https://insense.pro) - UGC and influencer collaboration platform.
 - [Creator.co](https://www.creator.co) - Self-serve influencer marketing platform.
+- [CreatorStock](https://creatorstock.io/) - Authentic vertical (9:16) stock video and UGC footage library for modern creators, brands, and short-form video campaigns.
 - [Billo](https://billo.app) - On-demand UGC video creation for brands.
 - [Tribe Dynamics](https://www.tribedynamics.com) - Influencer marketing analytics and campaigns.
 
