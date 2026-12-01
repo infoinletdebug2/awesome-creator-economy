@@ -86,6 +86,7 @@ Networks where creators earn commissions promoting products.
 
 - [Peddlum](https://peddlum.com) - Built-in affiliate tracking with click intelligence (IP, device, geo) and creator tier multipliers.
 - [Impact](https://impact.com) - Partnership automation platform with affiliate tracking.
+- [Marquorum](https://marquorum.com/) - Affiliate network where creators can promote AI services and earn recurring commissions on eligible subscriptions.
 - [ShareASale](https://www.shareasale.com) - Affiliate network with thousands of merchants.
 - [PartnerStack](https://partnerstack.com) - Partner ecosystem platform for SaaS companies.
 - [Refersion](https://www.refersion.com) - Affiliate tracking software for ecommerce brands.
