@@ -182,6 +182,7 @@ AI tools that help creators produce content faster.
 
 - [ChatGPT](https://chat.openai.com) - Conversational AI for writing and ideation.
 - [Claude](https://claude.ai) - AI assistant for writing, analysis, and creative work.
+- [Clipping AI](https://clippingai.org/) - Repurposes long videos into short clips with AI excerpt selection, transcript-based editing, and captions.
 - [Midjourney](https://www.midjourney.com) - AI image generation for visuals and concepts.
 - [Runware](https://runware.ai) - Fast AI image generation API.
 - [Fal.ai](https://fal.ai) - Generative AI inference platform.
