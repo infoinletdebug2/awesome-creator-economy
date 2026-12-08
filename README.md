@@ -79,6 +79,7 @@ Tools that connect brands with creators for user-generated content campaigns.
 - [Creator.co](https://www.creator.co) - Self-serve influencer marketing platform.
 - [Billo](https://billo.app) - On-demand UGC video creation for brands.
 - [Tribe Dynamics](https://www.tribedynamics.com) - Influencer marketing analytics and campaigns.
+- [WANT2VIEW](https://want2view.com/) - Network where clippers and UGC creators publish brand Shorts on their own channels and are paid for verified views.
 
 ## Affiliate Networks for Creators
 
