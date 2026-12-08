@@ -38,6 +38,7 @@ Tools for selling downloadable products, templates, ebooks, and digital assets.
 - [Ko-fi](https://ko-fi.com) - Support page and shop for creators with no platform fees.
 - [Paddle](https://paddle.com) - Payment infrastructure with global tax compliance for digital sellers.
 - [Widest Life](https://widest.life) - All-in-one super-app platform with 70+ apps covering every life stage from birth to end of life.
+- [fromband](https://from.band/) - All-in-one link in bio for musicians to sell music, merch and fan memberships and list show dates from one artist page, with a 0% platform fee.
 
 ## Marketplaces with Built-In Audiences
 
