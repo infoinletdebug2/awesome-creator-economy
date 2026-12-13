@@ -191,6 +191,7 @@ AI tools that help creators produce content faster.
 - [Fluxez](https://fluxez.com) - Generate a full working app from a single prompt.
 - [Fluxturn](https://fluxturn.com) - Automate creator and business workflows in minutes with AI.
 - [Imagitar](https://imagitar.com) - AI-powered creation of images, videos, and presentations in seconds.
+- [Lead Scorer](https://lead-scorer.com/) - Turns market observations into an editorial backlog and schedules approved LinkedIn posts through an MCP-connected assistant (early access).
 - [Postiz](https://postiz.com) - Open-source social media scheduling and AI content tools.
 
 ## Communities for Indie Creators
