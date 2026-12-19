@@ -214,6 +214,7 @@ Guides, articles, and tools for the creator economy.
 - [Indie Hackers Podcast](https://www.indiehackers.com/podcasts) - Interviews with indie founders.
 - [Awesome Indie](https://github.com/mezod/awesome-indie) - Resources for independent developers.
 - [Awesome SaaS Directories](https://github.com/mahseema/awesome-saas-directories) - Directories to launch and promote SaaS products.
+- [Sponsorly](https://sponsorly.acebiomedlabs.com/) - Free calculator that estimates a sponsorship rate from views and CPM, adds usage rights and exclusivity, and builds a rate card.
 
 ## Contributing
 
