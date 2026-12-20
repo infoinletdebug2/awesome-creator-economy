@@ -153,6 +153,7 @@ Tools to build recurring revenue communities.
 - [Circle](https://circle.so) - Community platform with paid memberships.
 - [Discord](https://discord.com) - Community platform with paid server subscriptions.
 - [Mighty Networks](https://www.mightynetworks.com) - Community platform with monetization.
+- [Prosper Social](https://prosper-social.com) - Ad-free creator platform for posts, articles, newsletters and podcasts with paid subscriptions and tips.
 
 ## Payment & Payout Solutions
 
