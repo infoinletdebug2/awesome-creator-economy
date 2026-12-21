@@ -214,6 +214,7 @@ Guides, articles, and tools for the creator economy.
 - [Indie Hackers Podcast](https://www.indiehackers.com/podcasts) - Interviews with indie founders.
 - [Awesome Indie](https://github.com/mezod/awesome-indie) - Resources for independent developers.
 - [Awesome SaaS Directories](https://github.com/mahseema/awesome-saas-directories) - Directories to launch and promote SaaS products.
+- [B2B Influencers](https://b2binfluencer.marketing/) - Helps newsletter writers, podcasters and creators find brands that sponsor similar publications and compare published rates.
 
 ## Contributing
 
