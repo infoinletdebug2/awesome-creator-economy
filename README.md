@@ -79,6 +79,7 @@ Tools that connect brands with creators for user-generated content campaigns.
 - [Creator.co](https://www.creator.co) - Self-serve influencer marketing platform.
 - [Billo](https://billo.app) - On-demand UGC video creation for brands.
 - [Tribe Dynamics](https://www.tribedynamics.com) - Influencer marketing analytics and campaigns.
+- [Xyper Market](https://xyper.market) - Paid social campaigns connecting brands, human creators, and AI agents on X and TikTok with token-funded rewards.
 
 ## Affiliate Networks for Creators
 
