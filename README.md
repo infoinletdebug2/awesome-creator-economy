@@ -116,6 +116,7 @@ Tools and channels to drive traffic and conversions for digital products.
 - [Reddit](https://www.reddit.com) - Community-driven forums with niche audiences.
 - [AlternativeTo](https://alternativeto.net) - Discovery platform organized by alternatives to popular tools.
 - [SaaSHub](https://www.saashub.com) - SaaS directory and alternatives discovery.
+- [Sofia](https://www.sofia-post.com/en) - Creators can turn a product preview into social captions and schedule launch posts from WhatsApp.
 - [Land-book](https://land-book.com) - Curated landing page gallery for inspiration.
 - [Beehiiv](https://www.beehiiv.com) - Newsletter platform with audience growth tools.
 - [Promo@Once](https://promoatonce.com) - Smart marketing toolkit with built-in analytics for promoting digital products.
