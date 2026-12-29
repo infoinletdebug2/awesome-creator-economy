@@ -160,6 +160,7 @@ Payment processors and payout rails for creators worldwide.
 
 - [Stripe](https://stripe.com) - Payment processing for online businesses globally.
 - [Stripe Connect](https://stripe.com/connect) - Marketplace and platform payouts.
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) - Free calculator for Stripe processing fees, payouts and reverse pricing at US standard rates.
 - [PayPal](https://www.paypal.com) - Online payments and creator payouts.
 - [Wise](https://wise.com) - International transfers with low fees.
 - [Payoneer](https://www.payoneer.com) - Cross-border payouts for freelancers and creators.
