@@ -190,6 +190,7 @@ AI tools that help creators produce content faster.
 - [Deskive](https://deskive.com) - All-in-one AI-powered workspace replacing Slack, Notion, Trello, Google Drive, and Zoom.
 - [Fluxez](https://fluxez.com) - Generate a full working app from a single prompt.
 - [Fluxturn](https://fluxturn.com) - Automate creator and business workflows in minutes with AI.
+- [GenPlenty](https://genplenty.com/) - Turns a product photo into a short video using prompts for camera and subject movement.
 - [Imagitar](https://imagitar.com) - AI-powered creation of images, videos, and presentations in seconds.
 - [Postiz](https://postiz.com) - Open-source social media scheduling and AI content tools.
 
